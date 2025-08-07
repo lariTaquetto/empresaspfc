@@ -1,0 +1,31 @@
+.navbar-tricolor {
+  background-color: #ffffff; /* fundo branco */
+  padding: 12px 40px;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  border-bottom: 3px solid #b30000; /* vermelho SPFC */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-link-tricolor {
+  color: #222222; /* cinza escuro, quase preto */
+  font-weight: 600;
+  font-size: 1.1rem;
+  text-decoration: none;
+  padding-bottom: 6px;
+  border-bottom: 3px solid transparent;
+  transition: border-color 0.3s ease, color 0.3s ease;
+}
+
+.nav-link-tricolor:hover,
+.nav-link-tricolor:focus {
+  color: #b30000; /* vermelho SPFC */
+  border-bottom: 3px solid #b30000;
+  outline: none;
+  cursor: pointer;
+}
